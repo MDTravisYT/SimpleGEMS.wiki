@@ -1,4 +1,9 @@
 NOTE: The MD player project here uses GEMS v2.5
+
+You will need the following from external sources:
+* PC side GEMS software
+* A MIDI device or a way to emulate MIDI devices (I use Sekaiju + LoopMIDI)
+
 # PC side software
 * Open `dosbox.exe`.
 * Mount the folder you put your GEMS PC software in on any drive.
