@@ -15,3 +15,5 @@ You will need the following from external sources:
 * Click "Browse" on "Normal ROM path". 
 * Select the ROM equal to the version of GEMS you're using.
 * Click "Start RetroArch".
+
+When you are done with this, you can now move onto launching the environment itself at [Setting up the GEMS editor environment](https://github.com/MDTravisYT/SimpleGEMS/wiki/Setting-up-the-GEMS-editor-environment).
