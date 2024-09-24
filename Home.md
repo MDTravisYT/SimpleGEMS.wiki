@@ -2,3 +2,7 @@
 Start here. This should guide you on how to set up the emulators to use the GEMS editor.
 ## [Launching the GEMS editor environment](https://github.com/MDTravisYT/SimpleGEMS/wiki/2.-Launching-the-GEMS-editor-environment)
 This shows you how to launch the GEMS editor.
+## [Playing your GEMS songs within the player](https://github.com/MDTravisYT/SimpleGEMS/wiki/3.-Playing-your-GEMS-songs-within-the-player)
+If you're making custom songs, follow this link to be able to play them in a separate ROM. This'll allow you to play them in emulators outside of RetroArch, and even hardware.
+## [Installing GEMS into your MD program](https://github.com/MDTravisYT/SimpleGEMS/wiki/4.-Installing-GEMS-into-your-MD-program)
+Want to install GEMS into your program or game? Follow this link.
