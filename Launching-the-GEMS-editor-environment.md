@@ -1,0 +1,12 @@
+NOTE: The MD player project here uses GEMS v2.5
+# PC side software
+* Open `dosbox.exe`.
+* Mount the folder you put your GEMS PC software in on any drive.
+  * Example: `mount c d:/dosbox/gems`
+* Launch `GEMS.EXE`.
+  * If `GEMS.EXE` is not in the same folder you mounted, but is in a subdirectory, navigate to there using `cd [folder name]`.
+# MD side software
+* Open `retroarch-phoenix.exe`.
+* Click "Browse" on "Normal ROM path". 
+* Select the ROM equal to the version of GEMS you're using.
+* Click "Start RetroArch".
