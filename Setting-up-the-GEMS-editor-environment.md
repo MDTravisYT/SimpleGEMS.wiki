@@ -16,4 +16,7 @@
   * `cycles=8000`
   * `midiinconfig=0`
   * `midioptions=inputmp401`
+
+
+When you are done with this, you can now move onto launching the environment itself at [Launching the GEMS editor environment](https://github.com/MDTravisYT/SimpleGEMS/wiki/Launching-the-GEMS-editor-environment).
   * `parallel1=gems`
