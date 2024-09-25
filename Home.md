@@ -1,5 +1,5 @@
 ## What version should I use?
-This repository has two versions of GEMS set up, that being 2.5 and 2.8, both under different branches. 2.8 is the default branch available, and is the most up-to-date version of GEMS available. 2.5 is older and has less features, but is generally more compatible with existing compiled GEMS projects.
+This repository has two versions of GEMS set up, that being 2.5 and 2.8, both under different branches. 2.8 is the default branch, and is the most up-to-date version of GEMS available. 2.5 is older and has less features, but is generally more compatible with existing compiled GEMS projects.
 ## [Setting up the GEMS editor environment](https://github.com/MDTravisYT/SimpleGEMS/wiki/1.-Setting-up-the-GEMS-editor-environment)
 Start here. This should guide you on how to set up the emulators to use the GEMS editor.
 ## [Launching the GEMS editor environment](https://github.com/MDTravisYT/SimpleGEMS/wiki/2.-Launching-the-GEMS-editor-environment)
